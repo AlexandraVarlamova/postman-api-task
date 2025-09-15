@@ -1,0 +1,73 @@
+{
+	"info": {
+		"_postman_id": "78b79cdc-5312-4462-9ea6-b5d94a367afa",
+		"name": "Postman-API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48434527"
+	},
+	"item": [
+		{
+			"name": "https://blog-platform.kata.academy/api/users",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{  \r\n    \"user\": {  \r\n        \"username\": \"Alexandra\",  \r\n        \"email\": \"alexandra@example.com\",  \r\n        \"password\": \"Alexandra\"  \r\n        } \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://blog-platform.kata.academy/api/users",
+					"protocol": "https",
+					"host": [
+						"blog-platform",
+						"kata",
+						"academy"
+					],
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://blog-platform.kata.academy/api/user",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzdmOTA2NWVmZjZlMWIwMGQyODExNyIsInVzZXJuYW1lIjoiYWxleGFuZHJhIiwiZXhwIjoxNzYzMTE5ODc4LCJpYXQiOjE3NTc5MzU4Nzh9.Pp3HOUtH_3SqWPYtOOJBhqF-gPMLiX9G5Dg3smgsb68",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://blog-platform.kata.academy/api/user",
+					"protocol": "https",
+					"host": [
+						"blog-platform",
+						"kata",
+						"academy"
+					],
+					"path": [
+						"api",
+						"user"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
